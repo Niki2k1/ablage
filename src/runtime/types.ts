@@ -139,7 +139,7 @@ export interface ImageTransformOptions {
 /** Result of {@link transformImage}: the processed bytes plus resolved metadata. */
 export interface ImageTransformResult {
   /** The processed image bytes. */
-  data: Buffer;
+  data: Uint8Array;
   /** MIME type of the processed image, e.g. `image/webp`. */
   mime: string;
   /** Resolved output format, e.g. `webp`. */
